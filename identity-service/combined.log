@@ -1,0 +1,119 @@
+{"level":"warn","message":"connecting to database","service":"identity-service","timestamp":"2026-01-02T10:33:32.125Z"}
+{"level":"info","message":"server started","service":"identity-service","timestamp":"2026-01-02T10:33:32.143Z"}
+{"level":"warn","message":"connected to database","service":"identity-service","timestamp":"2026-01-02T10:33:32.932Z"}
+{"level":"info","message":"received method : POST to url : /api/auth/register","service":"identity-service","timestamp":"2026-01-02T10:34:53.667Z"}
+{"level":"info","message":"received body contains [object Object]","service":"identity-service","timestamp":"2026-01-02T10:34:53.668Z"}
+{"level":"info","message":"registration process started","service":"identity-service","timestamp":"2026-01-02T10:34:53.676Z"}
+{"buffer":{"data":[105,87,159,77,79,40,53,114,199,251,56,21],"type":"Buffer"},"level":"warn","message":"registration completed","service":"identity-service","timestamp":"2026-01-02T10:34:53.859Z"}
+{"level":"warn","message":"got token successfully","service":"identity-service","timestamp":"2026-01-02T10:34:53.930Z"}
+{"level":"warn","message":"connecting to database","service":"identity-service","timestamp":"2026-01-03T05:02:22.324Z"}
+{"level":"info","message":"server started","service":"identity-service","timestamp":"2026-01-03T05:02:22.356Z"}
+{"level":"warn","message":"connected to database","service":"identity-service","timestamp":"2026-01-03T05:02:26.004Z"}
+{"level":"info","message":"received method : POST to url : /api/auth/login","service":"identity-service","timestamp":"2026-01-03T05:04:36.834Z"}
+{"level":"info","message":"received body contains [object Object]","service":"identity-service","timestamp":"2026-01-03T05:04:36.835Z"}
+{"level":"warn","message":"login process started","service":"identity-service","timestamp":"2026-01-03T05:04:36.846Z"}
+{"level":"warn","message":"data parsed successfully","service":"identity-service","timestamp":"2026-01-03T05:04:36.849Z"}
+{"level":"info","message":"user login successful","service":"identity-service","timestamp":"2026-01-03T05:04:37.251Z"}
+{"level":"info","message":"received method : POST to url : /api/auth/register","service":"identity-service","timestamp":"2026-01-03T05:04:59.625Z"}
+{"level":"info","message":"received body contains [object Object]","service":"identity-service","timestamp":"2026-01-03T05:04:59.626Z"}
+{"level":"info","message":"registration process started","service":"identity-service","timestamp":"2026-01-03T05:04:59.633Z"}
+{"buffer":{"data":[105,88,163,123,155,113,59,66,169,242,28,99],"type":"Buffer"},"level":"warn","message":"registration completed","service":"identity-service","timestamp":"2026-01-03T05:04:59.948Z"}
+{"level":"warn","message":"got token successfully","service":"identity-service","timestamp":"2026-01-03T05:05:00.043Z"}
+{"level":"warn","message":"connecting to database","service":"identity-service","timestamp":"2026-01-03T05:20:32.198Z"}
+{"level":"info","message":"server started","service":"identity-service","timestamp":"2026-01-03T05:20:32.230Z"}
+{"level":"warn","message":"connected to database","service":"identity-service","timestamp":"2026-01-03T05:20:32.933Z"}
+{"level":"warn","message":"connecting to database","service":"identity-service","timestamp":"2026-01-04T04:19:33.876Z"}
+{"level":"info","message":"server started","service":"identity-service","timestamp":"2026-01-04T04:19:33.894Z"}
+{"level":"warn","message":"connected to database","service":"identity-service","timestamp":"2026-01-04T04:19:39.683Z"}
+{"level":"info","message":"received method : POST to url : /api/auth/login","service":"identity-service","timestamp":"2026-01-04T04:20:07.681Z"}
+{"level":"info","message":"received body contains [object Object]","service":"identity-service","timestamp":"2026-01-04T04:20:07.681Z"}
+{"level":"warn","message":"login process started","service":"identity-service","timestamp":"2026-01-04T04:20:07.688Z"}
+{"level":"warn","message":"data parsed successfully","service":"identity-service","timestamp":"2026-01-04T04:20:07.689Z"}
+{"level":"info","message":"user login successful","service":"identity-service","timestamp":"2026-01-04T04:20:07.840Z"}
+{"level":"warn","message":"connecting to database","service":"identity-service","timestamp":"2026-01-04T04:20:56.010Z"}
+{"level":"info","message":"server started","service":"identity-service","timestamp":"2026-01-04T04:20:56.030Z"}
+{"level":"warn","message":"connected to database","service":"identity-service","timestamp":"2026-01-04T04:20:56.687Z"}
+{"level":"info","message":"received method : POST to url : /api/auth/login","service":"identity-service","timestamp":"2026-01-04T04:21:10.083Z"}
+{"level":"info","message":"received body contains [object Object]","service":"identity-service","timestamp":"2026-01-04T04:21:10.083Z"}
+{"level":"warn","message":"login process started","service":"identity-service","timestamp":"2026-01-04T04:21:10.089Z"}
+{"level":"warn","message":"data parsed successfully","service":"identity-service","timestamp":"2026-01-04T04:21:10.091Z"}
+{"level":"info","message":"user login successful","service":"identity-service","timestamp":"2026-01-04T04:21:10.251Z"}
+{"level":"warn","message":"connecting to database","service":"identity-service","timestamp":"2026-01-04T04:21:18.283Z"}
+{"level":"info","message":"server started","service":"identity-service","timestamp":"2026-01-04T04:21:18.308Z"}
+{"level":"info","message":"received method : POST to url : /api/auth/login","service":"identity-service","timestamp":"2026-01-04T04:21:18.551Z"}
+{"level":"info","message":"received body contains [object Object]","service":"identity-service","timestamp":"2026-01-04T04:21:18.552Z"}
+{"level":"warn","message":"login process started","service":"identity-service","timestamp":"2026-01-04T04:21:18.558Z"}
+{"level":"warn","message":"data parsed successfully","service":"identity-service","timestamp":"2026-01-04T04:21:18.560Z"}
+{"level":"warn","message":"connected to database","service":"identity-service","timestamp":"2026-01-04T04:21:18.963Z"}
+{"level":"info","message":"user login successful","service":"identity-service","timestamp":"2026-01-04T04:21:19.664Z"}
+{"level":"warn","message":"connecting to database","service":"identity-service","timestamp":"2026-01-04T06:05:35.374Z"}
+{"level":"info","message":"server started","service":"identity-service","timestamp":"2026-01-04T06:05:35.400Z"}
+{"level":"warn","message":"connected to database","service":"identity-service","timestamp":"2026-01-04T06:05:36.170Z"}
+{"level":"warn","message":"connecting to database","service":"identity-service","timestamp":"2026-01-04T06:23:21.266Z"}
+{"level":"info","message":"server started","service":"identity-service","timestamp":"2026-01-04T06:23:21.288Z"}
+{"level":"warn","message":"connected to database","service":"identity-service","timestamp":"2026-01-04T06:23:21.964Z"}
+{"level":"info","message":"received method : POST to url : /api/auth/login","service":"identity-service","timestamp":"2026-01-04T06:24:10.009Z"}
+{"level":"info","message":"received body contains [object Object]","service":"identity-service","timestamp":"2026-01-04T06:24:10.009Z"}
+{"level":"warn","message":"login process started","service":"identity-service","timestamp":"2026-01-04T06:24:10.016Z"}
+{"level":"warn","message":"data parsed successfully","service":"identity-service","timestamp":"2026-01-04T06:24:10.017Z"}
+{"level":"info","message":"user login successful","service":"identity-service","timestamp":"2026-01-04T06:24:10.233Z"}
+{"level":"warn","message":"connecting to database","service":"identity-service","timestamp":"2026-01-08T08:56:50.824Z"}
+{"level":"info","message":"server started","service":"identity-service","timestamp":"2026-01-08T08:56:50.843Z"}
+{"level":"warn","message":"connected to database","service":"identity-service","timestamp":"2026-01-08T08:56:51.488Z"}
+{"level":"info","message":"received method : POST to url : /api/auth/login","service":"identity-service","timestamp":"2026-01-08T08:57:56.040Z"}
+{"level":"info","message":"received body contains [object Object]","service":"identity-service","timestamp":"2026-01-08T08:57:56.041Z"}
+{"level":"warn","message":"login process started","service":"identity-service","timestamp":"2026-01-08T08:57:56.050Z"}
+{"level":"warn","message":"data parsed successfully","service":"identity-service","timestamp":"2026-01-08T08:57:56.053Z"}
+{"level":"info","message":"user login successful","service":"identity-service","timestamp":"2026-01-08T08:57:56.348Z"}
+{"level":"info","message":"received method : POST to url : /api/auth/login","service":"identity-service","timestamp":"2026-01-08T10:10:55.437Z"}
+{"level":"info","message":"received body contains [object Object]","service":"identity-service","timestamp":"2026-01-08T10:10:55.439Z"}
+{"level":"warn","message":"login process started","service":"identity-service","timestamp":"2026-01-08T10:10:55.446Z"}
+{"level":"warn","message":"data parsed successfully","service":"identity-service","timestamp":"2026-01-08T10:10:55.447Z"}
+{"level":"info","message":"user login successful","service":"identity-service","timestamp":"2026-01-08T10:10:55.646Z"}
+{"level":"warn","message":"connecting to database","service":"identity-service","timestamp":"2026-01-08T16:46:30.137Z"}
+{"level":"info","message":"server started","service":"identity-service","timestamp":"2026-01-08T16:46:30.157Z"}
+{"level":"warn","message":"connected to database","service":"identity-service","timestamp":"2026-01-08T16:46:31.484Z"}
+{"level":"info","message":"received method : POST to url : /api/auth/login","service":"identity-service","timestamp":"2026-01-08T16:46:50.710Z"}
+{"level":"info","message":"received body contains [object Object]","service":"identity-service","timestamp":"2026-01-08T16:46:50.710Z"}
+{"level":"warn","message":"login process started","service":"identity-service","timestamp":"2026-01-08T16:46:50.743Z"}
+{"level":"warn","message":"data parsed successfully","service":"identity-service","timestamp":"2026-01-08T16:46:50.744Z"}
+{"level":"info","message":"user login successful","service":"identity-service","timestamp":"2026-01-08T16:46:51.136Z"}
+{"level":"info","message":"received method : POST to url : /api/auth/login","service":"identity-service","timestamp":"2026-01-08T17:10:46.427Z"}
+{"level":"info","message":"received body contains [object Object]","service":"identity-service","timestamp":"2026-01-08T17:10:46.428Z"}
+{"level":"warn","message":"login process started","service":"identity-service","timestamp":"2026-01-08T17:10:46.429Z"}
+{"level":"warn","message":"data parsed successfully","service":"identity-service","timestamp":"2026-01-08T17:10:46.430Z"}
+{"level":"info","message":"user login successful","service":"identity-service","timestamp":"2026-01-08T17:10:46.954Z"}
+{"level":"info","message":"received method : POST to url : /api/auth/login","service":"identity-service","timestamp":"2026-01-08T17:28:04.617Z"}
+{"level":"info","message":"received body contains [object Object]","service":"identity-service","timestamp":"2026-01-08T17:28:04.617Z"}
+{"level":"warn","message":"login process started","service":"identity-service","timestamp":"2026-01-08T17:28:04.618Z"}
+{"level":"warn","message":"data parsed successfully","service":"identity-service","timestamp":"2026-01-08T17:28:04.618Z"}
+{"level":"info","message":"user login successful","service":"identity-service","timestamp":"2026-01-08T17:28:04.813Z"}
+{"level":"warn","message":"connecting to database","service":"identity-service","timestamp":"2026-01-09T05:19:48.341Z"}
+{"level":"info","message":"server started","service":"identity-service","timestamp":"2026-01-09T05:19:48.370Z"}
+{"level":"warn","message":"connected to database","service":"identity-service","timestamp":"2026-01-09T05:19:49.069Z"}
+{"level":"info","message":"received method : POST to url : /api/auth/register","service":"identity-service","timestamp":"2026-01-09T05:19:52.119Z"}
+{"level":"info","message":"received body contains [object Object]","service":"identity-service","timestamp":"2026-01-09T05:19:52.119Z"}
+{"level":"info","message":"registration process started","service":"identity-service","timestamp":"2026-01-09T05:19:52.130Z"}
+{"buffer":{"data":[105,96,143,248,93,113,219,112,252,122,44,80],"type":"Buffer"},"level":"warn","message":"registration completed","service":"identity-service","timestamp":"2026-01-09T05:19:52.413Z"}
+{"level":"warn","message":"got token successfully","service":"identity-service","timestamp":"2026-01-09T05:19:52.471Z"}
+{"level":"info","message":"received method : POST to url : /api/auth/login","service":"identity-service","timestamp":"2026-01-09T05:46:07.558Z"}
+{"level":"info","message":"received body contains [object Object]","service":"identity-service","timestamp":"2026-01-09T05:46:07.558Z"}
+{"level":"warn","message":"login process started","service":"identity-service","timestamp":"2026-01-09T05:46:07.561Z"}
+{"level":"warn","message":"data parsed successfully","service":"identity-service","timestamp":"2026-01-09T05:46:07.562Z"}
+{"level":"info","message":"user login successful","service":"identity-service","timestamp":"2026-01-09T05:46:08.147Z"}
+{"level":"warn","message":"connecting to database","service":"identity-service","timestamp":"2026-01-09T13:31:48.003Z"}
+{"level":"info","message":"server started","service":"identity-service","timestamp":"2026-01-09T13:31:48.022Z"}
+{"level":"warn","message":"connected to database","service":"identity-service","timestamp":"2026-01-09T13:31:48.631Z"}
+{"level":"info","message":"received method : POST to url : /api/auth/login","service":"identity-service","timestamp":"2026-01-09T13:49:39.758Z"}
+{"level":"info","message":"received body contains [object Object]","service":"identity-service","timestamp":"2026-01-09T13:49:39.758Z"}
+{"level":"warn","message":"login process started","service":"identity-service","timestamp":"2026-01-09T13:49:39.765Z"}
+{"level":"warn","message":"data parsed successfully","service":"identity-service","timestamp":"2026-01-09T13:49:39.766Z"}
+{"level":"info","message":"user login successful","service":"identity-service","timestamp":"2026-01-09T13:49:39.963Z"}
+{"level":"info","message":"received method : POST to url : /api/auth/login","service":"identity-service","timestamp":"2026-01-09T13:49:45.482Z"}
+{"level":"info","message":"received body contains [object Object]","service":"identity-service","timestamp":"2026-01-09T13:49:45.482Z"}
+{"level":"warn","message":"login process started","service":"identity-service","timestamp":"2026-01-09T13:49:45.485Z"}
+{"level":"warn","message":"data parsed successfully","service":"identity-service","timestamp":"2026-01-09T13:49:45.485Z"}
+{"level":"info","message":"user login successful","service":"identity-service","timestamp":"2026-01-09T13:49:45.652Z"}
+{"level":"warn","message":"connecting to database","service":"identity-service","timestamp":"2026-01-09T14:00:48.549Z"}
+{"level":"info","message":"server started","service":"identity-service","timestamp":"2026-01-09T14:00:48.567Z"}
+{"level":"warn","message":"connected to database","service":"identity-service","timestamp":"2026-01-09T14:00:49.171Z"}

@@ -1,0 +1,119 @@
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T05:39:53.661Z"}
+{"level":"warn","message":"server started successfully at port : 3002","service":"post-service","timestamp":"2026-01-09T05:39:53.666Z"}
+{"level":"warn","message":"connect to mongoose successfully","service":"post-service","timestamp":"2026-01-09T05:39:54.542Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T05:40:42.891Z"}
+{"level":"warn","message":"server started successfully at port : 3002","service":"post-service","timestamp":"2026-01-09T05:40:42.896Z"}
+{"level":"warn","message":"connect to mongoose successfully","service":"post-service","timestamp":"2026-01-09T05:40:43.665Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T05:41:25.006Z"}
+{"level":"error","message":"getaddrinfo ENOTFOUND ac-efwq4fq-shard-00-00.2mobxsa.mongodb.net","service":"post-service","timestamp":"2026-01-09T05:41:55.031Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T05:42:12.095Z"}
+{"level":"error","message":"querySrv ECONNREFUSED _mongodb._tcp.microservices.2mobxsa.mongodb.net","service":"post-service","timestamp":"2026-01-09T05:44:08.432Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T05:44:08.445Z"}
+{"level":"warn","message":"server started successfully at port : 3002","service":"post-service","timestamp":"2026-01-09T05:44:08.449Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T05:46:23.675Z"}
+{"level":"error","message":"Operation `posts.findOneAndDelete()` buffering timed out after 10000ms","service":"post-service","timestamp":"2026-01-09T05:46:33.701Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T05:47:10.469Z"}
+{"level":"warn","message":"server started successfully at port : 3002","service":"post-service","timestamp":"2026-01-09T05:47:10.473Z"}
+{"level":"warn","message":"connect to mongoose successfully","service":"post-service","timestamp":"2026-01-09T05:47:11.044Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T05:47:19.610Z"}
+{"level":"warn","message":"event publish successfully in queue","service":"post-service","timestamp":"2026-01-09T05:47:19.682Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T05:49:47.728Z"}
+{"level":"warn","message":"server started successfully at port : 3002","service":"post-service","timestamp":"2026-01-09T05:49:47.736Z"}
+{"level":"warn","message":"connect to mongoose successfully","service":"post-service","timestamp":"2026-01-09T05:49:48.545Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T05:50:17.174Z"}
+{"level":"warn","message":"server started successfully at port : 3002","service":"post-service","timestamp":"2026-01-09T05:50:17.179Z"}
+{"level":"warn","message":"connect to mongoose successfully","service":"post-service","timestamp":"2026-01-09T05:50:17.709Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T05:51:04.408Z"}
+{"level":"info","message":"posted added successfully","service":"post-service","timestamp":"2026-01-09T05:51:04.420Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T05:51:37.257Z"}
+{"level":"warn","message":"event publish successfully in queue","service":"post-service","timestamp":"2026-01-09T05:51:37.314Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T05:52:55.150Z"}
+{"level":"warn","message":"server started successfully at port : 3002","service":"post-service","timestamp":"2026-01-09T05:52:55.159Z"}
+{"level":"warn","message":"connect to mongoose successfully","service":"post-service","timestamp":"2026-01-09T05:52:56.389Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T05:54:08.827Z"}
+{"level":"warn","message":"server started successfully at port : 3002","service":"post-service","timestamp":"2026-01-09T05:54:08.833Z"}
+{"level":"warn","message":"connect to mongoose successfully","service":"post-service","timestamp":"2026-01-09T05:54:09.400Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T05:56:08.867Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T05:56:20.010Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T05:57:24.366Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T06:01:22.615Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T06:01:52.435Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T06:02:05.849Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T06:02:16.939Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T06:04:27.726Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T06:04:36.987Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T06:06:27.961Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T06:06:44.640Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T06:07:43.216Z"}
+{"level":"warn","message":"server started successfully at port : 3002","service":"post-service","timestamp":"2026-01-09T06:07:43.222Z"}
+{"level":"warn","message":"connect to mongoose successfully","service":"post-service","timestamp":"2026-01-09T06:07:43.746Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T06:09:08.016Z"}
+{"level":"warn","message":"server started successfully at port : 3002","service":"post-service","timestamp":"2026-01-09T06:09:08.022Z"}
+{"level":"warn","message":"connect to mongoose successfully","service":"post-service","timestamp":"2026-01-09T06:09:08.530Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T06:09:59.265Z"}
+{"level":"warn","message":"server started successfully at port : 3002","service":"post-service","timestamp":"2026-01-09T06:09:59.270Z"}
+{"level":"warn","message":"connect to mongoose successfully","service":"post-service","timestamp":"2026-01-09T06:09:59.910Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T06:10:09.415Z"}
+{"level":"error","message":"content is not a buffer","service":"post-service","timestamp":"2026-01-09T06:10:09.494Z"}
+{"level":"error","message":"Failed to publish media delete event content is not a buffer","service":"post-service","stack":"TypeError: content is not a buffer\n    at Connection.sendMessage (C:\\Users\\Jayesh\\Desktop\\developer\\microservices\\post-service\\node_modules\\amqplib\\lib\\connection.js:490:13)\n    at Channel.sendMessage (C:\\Users\\Jayesh\\Desktop\\developer\\microservices\\post-service\\node_modules\\amqplib\\lib\\channel.js:94:28)\n    at Channel.publish (C:\\Users\\Jayesh\\Desktop\\developer\\microservices\\post-service\\node_modules\\amqplib\\lib\\channel_model.js:158:17)\n    at publicEvent (C:\\Users\\Jayesh\\Desktop\\developer\\microservices\\post-service\\src\\utils\\rabbitmq.js:31:19)\n    at deletePost (C:\\Users\\Jayesh\\Desktop\\developer\\microservices\\post-service\\src\\controller\\post-controllers.js:136:13)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","timestamp":"2026-01-09T06:10:09.496Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T06:11:06.346Z"}
+{"level":"warn","message":"server started successfully at port : 3002","service":"post-service","timestamp":"2026-01-09T06:11:06.351Z"}
+{"level":"warn","message":"connect to mongoose successfully","service":"post-service","timestamp":"2026-01-09T06:11:07.997Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T06:11:14.261Z"}
+{"level":"info","message":"posted added successfully","service":"post-service","timestamp":"2026-01-09T06:11:14.274Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T06:11:55.103Z"}
+{"level":"warn","message":"server started successfully at port : 3002","service":"post-service","timestamp":"2026-01-09T06:11:55.109Z"}
+{"level":"warn","message":"connect to mongoose successfully","service":"post-service","timestamp":"2026-01-09T06:11:56.552Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T06:11:57.932Z"}
+{"level":"info","message":"posted added successfully","service":"post-service","timestamp":"2026-01-09T06:11:57.944Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T06:12:04.150Z"}
+{"level":"error","message":"The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received an instance of Object","service":"post-service","timestamp":"2026-01-09T06:12:04.211Z"}
+{"code":"ERR_INVALID_ARG_TYPE","level":"error","message":"Failed to publish media delete event The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received an instance of Object","service":"post-service","stack":"TypeError [ERR_INVALID_ARG_TYPE]: The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received an instance of Object\n    at Function.from (node:buffer:324:9)\n    at publicEvent (C:\\Users\\Jayesh\\Desktop\\developer\\microservices\\post-service\\src\\utils\\rabbitmq.js:31:61)\n    at deletePost (C:\\Users\\Jayesh\\Desktop\\developer\\microservices\\post-service\\src\\controller\\post-controllers.js:136:13)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","timestamp":"2026-01-09T06:12:04.213Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T06:13:53.482Z"}
+{"level":"warn","message":"server started successfully at port : 3002","service":"post-service","timestamp":"2026-01-09T06:13:53.487Z"}
+{"level":"warn","message":"connect to mongoose successfully","service":"post-service","timestamp":"2026-01-09T06:13:54.145Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T06:14:15.564Z"}
+{"level":"error","message":"post already deleted or does not exist","service":"post-service","timestamp":"2026-01-09T06:14:15.634Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T06:14:26.028Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T06:15:03.060Z"}
+{"level":"warn","message":"event publish successfully","service":"post-service","timestamp":"2026-01-09T06:15:03.114Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T06:17:38.741Z"}
+{"level":"error","message":"post already deleted or does not exist","service":"post-service","timestamp":"2026-01-09T06:17:38.795Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T06:18:02.962Z"}
+{"level":"info","message":"posted added successfully","service":"post-service","timestamp":"2026-01-09T06:18:02.967Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T06:18:15.964Z"}
+{"level":"warn","message":"event publish successfully","service":"post-service","timestamp":"2026-01-09T06:18:16.026Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T11:30:02.650Z"}
+{"level":"warn","message":"server started successfully at port : 3002","service":"post-service","timestamp":"2026-01-09T11:30:02.654Z"}
+{"level":"warn","message":"connect to mongoose successfully","service":"post-service","timestamp":"2026-01-09T11:30:03.271Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T13:31:53.786Z"}
+{"level":"warn","message":"server started successfully at port : 3002","service":"post-service","timestamp":"2026-01-09T13:31:53.791Z"}
+{"level":"warn","message":"connect to mongoose successfully","service":"post-service","timestamp":"2026-01-09T13:31:54.322Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T13:49:52.911Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T13:50:12.715Z"}
+{"level":"info","message":"posted added successfully","service":"post-service","timestamp":"2026-01-09T13:50:12.721Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T13:50:46.584Z"}
+{"level":"warn","message":"event publish successfully","service":"post-service","timestamp":"2026-01-09T13:50:46.632Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T13:53:47.666Z"}
+{"level":"info","message":"posted added successfully","service":"post-service","timestamp":"2026-01-09T13:53:47.667Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T13:53:55.225Z"}
+{"level":"warn","message":"event publish successfully","service":"post-service","timestamp":"2026-01-09T13:53:55.268Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T13:57:25.574Z"}
+{"level":"info","message":"posted added successfully","service":"post-service","timestamp":"2026-01-09T13:57:25.575Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T13:57:29.927Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T13:57:47.752Z"}
+{"level":"error","message":"post already deleted or does not exist","service":"post-service","timestamp":"2026-01-09T13:57:47.798Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T13:57:55.092Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T13:58:02.997Z"}
+{"level":"warn","message":"event publish successfully","service":"post-service","timestamp":"2026-01-09T13:58:03.044Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T13:59:09.368Z"}
+{"level":"info","message":"posted added successfully","service":"post-service","timestamp":"2026-01-09T13:59:09.369Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T13:59:15.858Z"}
+{"level":"warn","message":"event publish successfully","service":"post-service","timestamp":"2026-01-09T13:59:15.911Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T13:59:54.407Z"}
+{"level":"info","message":"posted added successfully","service":"post-service","timestamp":"2026-01-09T13:59:54.409Z"}
+{"level":"warn","message":"user is authenticated successfully","service":"post-service","timestamp":"2026-01-09T14:00:20.725Z"}
+{"level":"warn","message":"event publish successfully","service":"post-service","timestamp":"2026-01-09T14:00:20.768Z"}
+{"level":"warn","message":"connected to rabbitMQ successfully","service":"post-service","timestamp":"2026-01-09T14:00:49.952Z"}
+{"level":"warn","message":"server started successfully at port : 3002","service":"post-service","timestamp":"2026-01-09T14:00:49.957Z"}
+{"level":"warn","message":"connect to mongoose successfully","service":"post-service","timestamp":"2026-01-09T14:00:50.548Z"}
