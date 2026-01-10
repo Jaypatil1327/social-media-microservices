@@ -16,6 +16,12 @@ const upload = async (req, res) => {
       publicId: public_id,
     });
 
+    await addMedia("search.media", {
+      user_id: newlyCreatedPost.user,
+      public_id: newlyCreatedPost.publicId,
+      caption: newlyCreatedPost.url,
+    });
+
     res.status(201).json({
       message: newlyCreatedPost,
       success: true,

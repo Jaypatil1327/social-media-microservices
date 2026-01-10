@@ -1,5 +1,6 @@
 const cloudinary = require("cloudinary");
 const logger = require("./logger");
+const Media = require("../models/media.model");
 
 // setting up config :
 cloudinary.v2.config({
@@ -37,6 +38,9 @@ async function deleteImage(mediaId) {
     const { result } = await cloudinary.v2.uploader.destroy(mediaId);
     logger.info(result);
     if (result === "ok") logger.warn("image delete successfully");
+
+    const deleteMedia = await Media.findAndDelete({ mediaId });
+    if (deleteMedia) logger.warn("deleted from database successfully");
     throw new Error("image already deleted");
   } catch (error) {
     logger.error(error.message);

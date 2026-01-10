@@ -35,4 +35,19 @@ async function publicEvent(routingKey, value) {
   }
 }
 
-module.exports = { connectionMQ, publicEvent };
+async function searchEvent(routingKey, value) {
+  try {
+    if (!channel) {
+      await connectionMQ();
+    }
+
+    const payload = JSON.stringify(value);
+    await channel.publish(EXCHANGE_NAME, routingKey, Buffer.from(payload));
+    logger.warn("send to search successfully");
+  } catch (e) {
+    logger.error(error.message);
+    throw error;
+  }
+}
+
+module.exports = { connectionMQ, publicEvent, searchEvent };

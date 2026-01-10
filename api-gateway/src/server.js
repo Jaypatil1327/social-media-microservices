@@ -75,4 +75,5 @@ app.use(
   })
 );
 
+app.use("/v1/search", proxy(process.env.SEARCH_URL));
 app.use(errorHandler);

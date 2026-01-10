@@ -6,8 +6,14 @@ const postSchema = mongoose.Schema(
       type: mongoose.Schema.Types.ObjectId,
       ref: "User",
     },
-    caption: String,
-    mediaId: String,
+    caption: {
+      type: String,
+      required: true,
+    },
+    mediaId: {
+      type: String,
+      default: "",
+    },
     createdAt: {
       type: Date,
       default: Date.now,

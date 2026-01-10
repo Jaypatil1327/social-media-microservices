@@ -1,6 +1,6 @@
 const Post = require("../models/postSchema");
 const logger = require("../utils/logger");
-const { publicEvent } = require("../utils/rabbitmq");
+const { publicEvent, searchEvent } = require("../utils/rabbitmq");
 
 async function revalidateToken(client) {
   const keys = await client.keys("posts:*");
@@ -18,12 +18,25 @@ const createPost = async (req, res) => {
 
     const newlyCreatedPost = Post({
       user: userid,
-      mediaId: mediaId || [],
+      mediaId: mediaId,
       caption,
     });
+
     logger.info("posted added successfully");
     await newlyCreatedPost.save();
+
+    console.log(newlyCreatedPost);
+
     await revalidateToken(req.redisClient);
+
+    searchEvent("search.post", {
+      public_id: newlyCreatedPost._id,
+      user_id: userid,
+      content:
+        newlyCreatedPost.mediaId.length !== 0
+          ? newlyCreatedPost.mediaId
+          : newlyCreatedPost.caption,
+    });
 
     res.status(201).json({
       success: true,

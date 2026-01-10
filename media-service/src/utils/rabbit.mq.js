@@ -22,6 +22,17 @@ async function connectionMQ() {
   }
 }
 
+async function addMedia(routingKey, value) {
+  try {
+    if (!channel) {
+      await connectionMQ();
+    }
+    const payload = JSON.stringify(value);
+    await channel.publish(EXCHANGE_NAME, routingKey, Buffer.from(payload));
+    console.log("add media event publish successfully");
+  } catch (error) {}
+}
+
 async function ListenEvent(routingKey, serviceKey, cb) {
   try {
     if (!channel) {
@@ -45,4 +56,4 @@ async function ListenEvent(routingKey, serviceKey, cb) {
   }
 }
 
-module.exports = { ListenEvent, connectionMQ };
+module.exports = { ListenEvent, connectionMQ, addMedia };

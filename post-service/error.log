@@ -8,3 +8,6 @@
 {"level":"error","message":"post already deleted or does not exist","service":"post-service","timestamp":"2026-01-09T06:14:15.634Z"}
 {"level":"error","message":"post already deleted or does not exist","service":"post-service","timestamp":"2026-01-09T06:17:38.795Z"}
 {"level":"error","message":"post already deleted or does not exist","service":"post-service","timestamp":"2026-01-09T13:57:47.798Z"}
+{"level":"error","message":"post already deleted or does not exist","service":"post-service","timestamp":"2026-01-10T06:07:24.753Z"}
+{"level":"error","message":"Cannot read properties of undefined (reading 'length')","service":"post-service","timestamp":"2026-01-10T11:47:39.171Z"}
+{"level":"error","message":"Cannot read properties of undefined (reading 'length')","service":"post-service","timestamp":"2026-01-10T11:48:30.614Z"}

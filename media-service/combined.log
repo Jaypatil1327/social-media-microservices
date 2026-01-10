@@ -487,3 +487,51 @@
 {"level":"info","message":"server is connected : 3003","service":"media-service","timestamp":"2026-01-09T14:00:42.883Z"}
 {"level":"warn","message":"consumer queue bind successfully","service":"media-service","timestamp":"2026-01-09T14:00:42.925Z"}
 {"level":"info","message":"connected to db successfully","service":"media-service","timestamp":"2026-01-09T14:00:43.504Z"}
+{"level":"info","message":"process started","service":"media-service","timestamp":"2026-01-10T06:00:28.456Z"}
+{"level":"warn","message":"connected to redis successfully","service":"media-service","timestamp":"2026-01-10T06:00:28.460Z"}
+{"level":"info","message":"channel created successfully","service":"media-service","timestamp":"2026-01-10T06:00:28.499Z"}
+{"level":"info","message":"server is connected : 3003","service":"media-service","timestamp":"2026-01-10T06:00:28.502Z"}
+{"level":"warn","message":"consumer queue bind successfully","service":"media-service","timestamp":"2026-01-10T06:00:28.549Z"}
+{"level":"info","message":"connected to db successfully","service":"media-service","timestamp":"2026-01-10T06:00:29.203Z"}
+{"level":"warn","message":"stream uploaded successfully","service":"media-service","timestamp":"2026-01-10T06:05:06.248Z"}
+{"level":"info","message":{"api_key":"856747222693351","asset_folder":"","asset_id":"7cef0736643faa5b062b8cdc19d7c253","bytes":155440,"created_at":"2026-01-10T06:05:05Z","display_name":"h1psffy7v52fryeevaax","etag":"68a8a98c813c9550b9681c7c75a1c3c3","format":"png","height":836,"original_filename":"file","placeholder":false,"public_id":"h1psffy7v52fryeevaax","resource_type":"image","secure_url":"https://res.cloudinary.com/dd2awhlgx/image/upload/v1768025105/h1psffy7v52fryeevaax.png","signature":"9642f55c83f00f08e02f35182c511c6ffebede6b","tags":[],"type":"upload","url":"http://res.cloudinary.com/dd2awhlgx/image/upload/v1768025105/h1psffy7v52fryeevaax.png","version":1768025105,"version_id":"da7a0f8fbabdad508441cc53b335d04e","width":486},"service":"media-service","timestamp":"2026-01-10T06:05:06.249Z"}
+{"level":"warn","message":"image uploaded successfully","service":"media-service","timestamp":"2026-01-10T06:05:06.250Z"}
+{"level":"info","message":"ok","service":"media-service","timestamp":"2026-01-10T06:07:00.122Z"}
+{"level":"warn","message":"image delete successfully","service":"media-service","timestamp":"2026-01-10T06:07:00.123Z"}
+{"level":"error","message":"image already deleted","service":"media-service","timestamp":"2026-01-10T06:07:00.123Z"}
+{"level":"warn","message":"media deleted successfully","service":"media-service","timestamp":"2026-01-10T06:07:00.123Z"}
+{"level":"info","message":"process started","service":"media-service","timestamp":"2026-01-10T06:10:16.745Z"}
+{"level":"warn","message":"connected to redis successfully","service":"media-service","timestamp":"2026-01-10T06:10:16.749Z"}
+{"level":"info","message":"channel created successfully","service":"media-service","timestamp":"2026-01-10T06:10:16.831Z"}
+{"level":"info","message":"server is connected : 3003","service":"media-service","timestamp":"2026-01-10T06:10:16.834Z"}
+{"level":"warn","message":"consumer queue bind successfully","service":"media-service","timestamp":"2026-01-10T06:10:16.839Z"}
+{"level":"info","message":"connected to db successfully","service":"media-service","timestamp":"2026-01-10T06:10:17.393Z"}
+{"level":"info","message":"process started","service":"media-service","timestamp":"2026-01-10T06:12:00.361Z"}
+{"level":"warn","message":"connected to redis successfully","service":"media-service","timestamp":"2026-01-10T06:12:00.365Z"}
+{"level":"info","message":"channel created successfully","service":"media-service","timestamp":"2026-01-10T06:12:00.407Z"}
+{"level":"info","message":"server is connected : 3003","service":"media-service","timestamp":"2026-01-10T06:12:00.410Z"}
+{"level":"warn","message":"consumer queue bind successfully","service":"media-service","timestamp":"2026-01-10T06:12:00.415Z"}
+{"level":"info","message":"connected to db successfully","service":"media-service","timestamp":"2026-01-10T06:12:01.017Z"}
+{"level":"info","message":"process started","service":"media-service","timestamp":"2026-01-10T10:13:20.634Z"}
+{"level":"warn","message":"connected to redis successfully","service":"media-service","timestamp":"2026-01-10T10:13:20.638Z"}
+{"level":"info","message":"channel created successfully","service":"media-service","timestamp":"2026-01-10T10:13:20.690Z"}
+{"level":"info","message":"server is connected : 3003","service":"media-service","timestamp":"2026-01-10T10:13:20.693Z"}
+{"level":"warn","message":"consumer queue bind successfully","service":"media-service","timestamp":"2026-01-10T10:13:20.700Z"}
+{"level":"info","message":"connected to db successfully","service":"media-service","timestamp":"2026-01-10T10:13:21.275Z"}
+{"level":"info","message":"process started","service":"media-service","timestamp":"2026-01-10T11:37:03.425Z"}
+{"level":"warn","message":"connected to redis successfully","service":"media-service","timestamp":"2026-01-10T11:37:03.431Z"}
+{"level":"info","message":"channel created successfully","service":"media-service","timestamp":"2026-01-10T11:37:03.505Z"}
+{"level":"info","message":"server is connected : 3003","service":"media-service","timestamp":"2026-01-10T11:37:03.511Z"}
+{"level":"warn","message":"consumer queue bind successfully","service":"media-service","timestamp":"2026-01-10T11:37:03.532Z"}
+{"level":"info","message":"process started","service":"media-service","timestamp":"2026-01-10T11:42:49.628Z"}
+{"level":"warn","message":"connected to redis successfully","service":"media-service","timestamp":"2026-01-10T11:42:49.636Z"}
+{"level":"info","message":"channel created successfully","service":"media-service","timestamp":"2026-01-10T11:42:49.714Z"}
+{"level":"info","message":"server is connected : 3003","service":"media-service","timestamp":"2026-01-10T11:42:49.719Z"}
+{"level":"warn","message":"consumer queue bind successfully","service":"media-service","timestamp":"2026-01-10T11:42:49.740Z"}
+{"level":"info","message":"connected to db successfully","service":"media-service","timestamp":"2026-01-10T11:42:50.793Z"}
+{"level":"info","message":"process started","service":"media-service","timestamp":"2026-01-10T12:04:26.839Z"}
+{"level":"warn","message":"connected to redis successfully","service":"media-service","timestamp":"2026-01-10T12:04:26.845Z"}
+{"level":"info","message":"channel created successfully","service":"media-service","timestamp":"2026-01-10T12:04:26.972Z"}
+{"level":"info","message":"server is connected : 3003","service":"media-service","timestamp":"2026-01-10T12:04:26.977Z"}
+{"level":"warn","message":"consumer queue bind successfully","service":"media-service","timestamp":"2026-01-10T12:04:26.998Z"}
+{"level":"info","message":"connected to db successfully","service":"media-service","timestamp":"2026-01-10T12:04:27.524Z"}

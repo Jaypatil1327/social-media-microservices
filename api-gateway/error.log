@@ -24,3 +24,31 @@
 {"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-09T13:49:35.458Z"}
 {"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-09T13:50:06.604Z"}
 {"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-09T13:50:20.422Z"}
+{"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-10T06:04:29.561Z"}
+{"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-10T06:05:44.703Z"}
+{"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-10T10:15:59.891Z"}
+{"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-10T10:20:19.548Z"}
+{"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-10T10:21:16.294Z"}
+{"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-10T10:21:19.105Z"}
+{"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-10T10:21:35.934Z"}
+{"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-10T10:21:38.133Z"}
+{"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-10T10:21:59.076Z"}
+{"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-10T10:22:42.805Z"}
+{"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-10T10:23:22.648Z"}
+{"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-10T10:23:53.361Z"}
+{"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-10T10:24:46.440Z"}
+{"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-10T10:30:53.035Z"}
+{"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-10T10:32:28.016Z"}
+{"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-10T10:32:45.392Z"}
+{"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-10T10:32:48.482Z"}
+{"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-10T10:33:28.298Z"}
+{"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-10T10:33:51.376Z"}
+{"level":"error","message":"TypeError: logger is not a function\n    at Object.handler (C:\\Users\\Jayesh\\Desktop\\developer\\microservices\\api-gateway\\src\\utils\\rate-limiter.js:13:9)\n    at C:\\Users\\Jayesh\\Desktop\\developer\\microservices\\api-gateway\\node_modules\\express-rate-limit\\dist\\index.cjs:939:16\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async C:\\Users\\Jayesh\\Desktop\\developer\\microservices\\api-gateway\\node_modules\\express-rate-limit\\dist\\index.cjs:825:5","service":"api-gateway","timestamp":"2026-01-10T10:35:55.355Z"}
+{"level":"error","message":"error","service":"api-gateway","timestamp":"2026-01-10T10:36:18.677Z"}
+{"level":"error","message":"Error: connect ECONNREFUSED ::1:3004\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","service":"api-gateway","timestamp":"2026-01-10T10:42:09.564Z"}
+{"level":"error","message":"Error: connect ECONNREFUSED ::1:3004\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","service":"api-gateway","timestamp":"2026-01-10T10:42:12.281Z"}
+{"level":"error","message":"Error: connect ECONNREFUSED ::1:3004\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","service":"api-gateway","timestamp":"2026-01-10T10:42:14.485Z"}
+{"level":"error","message":"Error: connect ECONNREFUSED ::1:3004\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","service":"api-gateway","timestamp":"2026-01-10T11:44:05.210Z"}
+{"level":"error","message":"Error: connect ECONNREFUSED ::1:3004\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","service":"api-gateway","timestamp":"2026-01-10T11:44:08.484Z"}
+{"level":"error","message":"Error: connect ECONNREFUSED ::1:3004\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","service":"api-gateway","timestamp":"2026-01-10T11:49:44.727Z"}
+{"level":"error","message":"Error: connect ECONNREFUSED ::1:3004\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","service":"api-gateway","timestamp":"2026-01-10T12:02:35.199Z"}
